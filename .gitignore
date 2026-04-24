@@ -1,0 +1,27 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Class/course files (not part of personal project portfolio)
+58200_gp_overview_and_deliverables.pdf
+1-Page Status Report and Query log.docx
+
+# Thumbnails
+._*
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# BigQuery credentials (never commit these)
+*.json
+service-account*.json
+gcp-credentials*
