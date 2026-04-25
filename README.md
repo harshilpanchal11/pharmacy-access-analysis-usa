@@ -113,4 +113,4 @@ pharmacy-access-analysis-usa/
 ## Author
 
 **Harshil Panchal**  
-[GitHub](https://github.com/harshilpanchal) · [LinkedIn](https://linkedin.com/in/harshilpanchal)
+[GitHub](https://github.com/harshilpanchal) · [LinkedIn](https://www.linkedin.com/in/harshil-panchal355/)
